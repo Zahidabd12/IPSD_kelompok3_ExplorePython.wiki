@@ -31,7 +31,7 @@ print("Elemen kedua     :", arr1[1])   # 20
 print("Elemen terakhir  :", arr1[-1])  # 50
 ```
 #### Output
-``` txt
+``` text
 Array 1D: [10 20 30 40 50]
 Elemen pertama   : 10
 Elemen kedua     : 20
@@ -52,7 +52,7 @@ print("Elemen baris 1 kolom 2:", arr2[1, 2])  # 6
 print("Elemen baris terakhir kolom terakhir:", arr2[-1, -1])  # 9
 ```
 ##### Output
-``` txt
+``` text
 Array 2D:
  [[1 2 3]
  [4 5 6]
@@ -77,7 +77,7 @@ print("Elemen [0, 1, 2]:", arr3[0, 1, 2])  # 6
 print("Elemen [1, 1, 1]:", arr3[1, 1, 1])  # 11
 ```
 ##### Ouput
-``` txt
+``` text
 Array 3D:
  [[[ 1  2  3]
   [ 4  5  6]]
