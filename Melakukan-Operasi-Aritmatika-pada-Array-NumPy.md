@@ -82,6 +82,7 @@ z = np.array([1, 2, 3, 4])
 x / z
 ```
 ##### Output
+``` text
 Error:
 [1;31m---------------------------------------------------------------------------[0m
 [1;31mValueError[0m                                Traceback (most recent call last)
@@ -178,12 +179,12 @@ array([[2, 2],
        [4, 4]])
 ```
 
-x = x + y itu setara dengan x += y
-Macam-macam Operasi Aritmatika
-________________________________
-+, +=     Addition
--, -=     Subtraction
-*, *=     Multiplication
-/, /=     Division
-//, //=   Integer division
-**, **=   Exponentiation
+##### x = x + y itu setara dengan x += y
+##### Macam-macam Operasi Aritmatika
+##### ________________________________
+##### +, +=     Addition
+##### -, -=     Subtraction
+##### *, *=     Multiplication
+##### /, /=     Division
+##### //, //=   Integer division
+##### **, **=   Exponentiation
