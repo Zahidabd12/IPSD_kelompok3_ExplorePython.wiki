@@ -59,7 +59,7 @@ print(a[b])
 
 ```
 ##### Output
-``` txt
+``` text
 [False False  True  True False]
 [30 40]
 ```
