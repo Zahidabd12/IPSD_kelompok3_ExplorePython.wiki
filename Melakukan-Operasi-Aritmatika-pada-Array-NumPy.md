@@ -196,7 +196,6 @@ array([[2, 2],
 
 x = x + y itu setara dengan x += y <br>
 ## Macam-macam Operasi Aritmatika <br>
-________________________________ <br>
 * +, +=     Addition
 * -, -=     Subtraction
 * *, *=     Multiplication
