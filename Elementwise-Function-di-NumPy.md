@@ -39,3 +39,67 @@ Output
 array([-0.    , -0.5878, -0.9511, -0.9511, -0.5878,  0.    ,  0.5878,
         0.9511,  0.9511,  0.5878,  0.    ])
 ```
+## Elementwise Arithmetic & Related Functions in NumPy
+Beberapa fungsi aritmatika dan terkait dalam NumPy yang bekerja **elementwise** pada array:
+`np.add`, `np.subtract`, `np.multiply`, `np.divide` –> addition, subtraction, multiplication, and division of two arrays
+`np.power` –> raises first input argument to the power of the second (applied elementwise)
+`np.remainder` –> remainder (sisa) dari hasil pembagian
+`np.reciprocal` –> reciprocal (kebalikan/invers) dari setiap elemen
+`np.real`, `np.imag`, `np.conj` –> real part, imaginary part, and complex conjugate of array elements
+`np.sign`, `np.abs` –> sign (tanda) dan absolute value (nilai mutlak)
+`np.floor`, `np.ceil`, `np.rint` –> konversi ke bilangan bulat: floor (bawah), ceil (atas), dan rint (pembulatan ke bilangan terdekat)
+`np.round` –> membulatkan ke jumlah desimal tertentu
+Input
+``` python
+np.add(np.sin(x) ** 2, np.cos(x) ** 2) #contoh operasi pertambahan
+```
+Output
+``` text
+array([1., 1., 1., 1., 1., 1., 1., 1., 1., 1., 1.])
+```
+Input
+``` python
+def heaviside(x):       #test fungsi def
+    return 1 if x > 0 else 0
+heaviside(-1)
+```
+Output
+``` text
+0
+```
+Input
+``` python
+heaviside(1.5)
+```
+Output
+``` text
+1
+```
+Input
+``` python
+x = np.linspace(-5, 5, 11)      #buat array -5 sampai 5 sebanyak 11 kali
+heaviside(x)
+```
+Output
+``` text
+[31m---------------------------------------------------------------------------[39m
+[31mValueError[39m                                Traceback (most recent call last)
+[36mCell[39m[36m [39m[32mIn[63][39m[32m, line 2[39m
+[32m      1[39m x = np.linspace(-[32m5[39m, [32m5[39m, [32m11[39m)
+[32m----> [39m[32m2[39m [43mheaviside[49m[43m([49m[43mx[49m[43m)[49m
+
+[36mCell[39m[36m [39m[32mIn[59][39m[32m, line 2[39m, in [36mheaviside[39m[34m(x)[39m
+[32m      1[39m [38;5;28;01mdef[39;00m[38;5;250m [39m[34mheaviside[39m(x):
+[32m----> [39m[32m2[39m     [38;5;28;01mreturn[39;00m [32m1[39m [38;5;28;01mif[39;00m [43mx[49m[43m [49m[43m>[49m[43m [49m[32;43m0[39;49m [38;5;28;01melse[39;00m [32m0[39m
+
+[31mValueError[39m: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+```
+Input
+``` python
+heaviside = np.vectorize(heaviside)     #ubah jdi fungsi vector
+heaviside(x)
+```
+Output
+``` text
+array([0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1])
+```
