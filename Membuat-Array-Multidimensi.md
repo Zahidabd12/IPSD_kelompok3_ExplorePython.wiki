@@ -8,7 +8,7 @@
 * 2D : jadwal pelajaran di sekolah (baris = hari, kolom = jam pelajaran).
 * 3D : kumpulan beberapa jadwal untuk kelas yang berbeda (setiap kelas punya tabel jadwal masing-masing).
 #### a)	Array 1 dimensi 
-##### Input :
+Input :
 ``` python 
 import numpy as np
 arr1 = np.array([10, 20, 30, 40, 50])
@@ -17,14 +17,14 @@ print("Array 1 Dimensi:")
 print(arr1)
 print("Shape:", arr1.shape)
 ```
-##### Output
+Output
 ``` text
 Array 1 Dimensi:
 [10 20 30 40 50]
 Shape: (5,)
 ```
 #### b)	Array 2 dimensi (matriks 3x3)
-##### Input :
+Input :
 ``` python
 array_2d = np.array([[1, 2, 3],
                      [4, 5, 6],
@@ -34,7 +34,7 @@ print("Array 2 Dimensi:")
 print(array_2d)
 print("\nBentuk array 2D:", array_2d.shape)
 ```
-##### Output
+Output
 ``` text
 Array 2 Dimensi:
 [[1 2 3]
@@ -44,7 +44,7 @@ Array 2 Dimensi:
 Bentuk array 2D: (3, 3)
 ```
 #### c)	Array 3 dimensi (matriks 2x3x3)
-##### Input : 
+Input : 
 ``` python
 array_3d = np.array([[[1, 2, 3],
                       [4, 5, 6],
@@ -58,7 +58,7 @@ print("\nArray 3 Dimensi:")
 print(array_3d)
 print("Bentuk array 3D:", array_3d.shape)
 ```
-##### Output
+Output
 ``` text
 Array 3 Dimensi:
 [[[ 1  2  3]
