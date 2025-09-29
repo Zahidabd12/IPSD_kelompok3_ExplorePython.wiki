@@ -1,4 +1,3 @@
-# Memanipulasi Matriks dan Operasi – Operasi Matriks
 ## Manipulasi matriks artinya melakukan perubahan bentuk/struktur matriks tanpa mengubah konsep matematisnya. Dalam NumPy yaitu mengubah bentuk, posisi, atau struktur data.
 
 #### a) Transpose = Menukar baris jadi kolom, kolom jadi baris.
@@ -373,15 +372,3 @@ Elemen [0, 0, 0]: 1
 Elemen [0, 1, 2]: 6
 Elemen [1, 1, 1]: 11
 ```
-
-
-
-
-
-
-
-
-
-
-
-
