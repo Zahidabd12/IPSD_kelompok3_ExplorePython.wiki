@@ -41,14 +41,14 @@ array([-0.    , -0.5878, -0.9511, -0.9511, -0.5878,  0.    ,  0.5878,
 ```
 ## Elementwise Arithmetic & Related Functions in NumPy
 Beberapa fungsi aritmatika dan terkait dalam NumPy yang bekerja **elementwise** pada array:
-`np.add`, `np.subtract`, `np.multiply`, `np.divide` –> addition, subtraction, multiplication, and division of two arrays
-`np.power` –> raises first input argument to the power of the second (applied elementwise)
-`np.remainder` –> remainder (sisa) dari hasil pembagian
-`np.reciprocal` –> reciprocal (kebalikan/invers) dari setiap elemen
-`np.real`, `np.imag`, `np.conj` –> real part, imaginary part, and complex conjugate of array elements
-`np.sign`, `np.abs` –> sign (tanda) dan absolute value (nilai mutlak)
-`np.floor`, `np.ceil`, `np.rint` –> konversi ke bilangan bulat: floor (bawah), ceil (atas), dan rint (pembulatan ke bilangan terdekat)
-`np.round` –> membulatkan ke jumlah desimal tertentu
+* `np.add`, `np.subtract`, `np.multiply`, `np.divide` –> addition, subtraction, multiplication, and division of two arrays
+* `np.power` –> raises first input argument to the power of the second (applied elementwise)
+* `np.remainder` –> remainder (sisa) dari hasil pembagian
+* `np.reciprocal` –> reciprocal (kebalikan/invers) dari setiap elemen
+* `np.real`, `np.imag`, `np.conj` –> real part, imaginary part, and complex conjugate of array elements
+* `np.sign`, `np.abs` –> sign (tanda) dan absolute value (nilai mutlak)
+* `np.floor`, `np.ceil`, `np.rint` –> konversi ke bilangan bulat: floor (bawah), ceil (atas), dan rint (pembulatan ke bilangan terdekat)
+* `np.round` –> membulatkan ke jumlah desimal tertentu
 Input
 ``` python
 np.add(np.sin(x) ** 2, np.cos(x) ** 2) #contoh operasi pertambahan
