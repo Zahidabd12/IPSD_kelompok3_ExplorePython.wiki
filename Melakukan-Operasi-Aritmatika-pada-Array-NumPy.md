@@ -178,7 +178,7 @@ Input
 ``` python
 x/z
 ```
-##### Output
+Output
 ``` text
 array([[0.5 , 1.  ],
        [0.75, 1.  ]])
@@ -194,12 +194,12 @@ array([[2, 2],
        [4, 4]])
 ```
 
-##### x = x + y itu setara dengan x += y
-##### Macam-macam Operasi Aritmatika
-##### ________________________________
-##### +, +=     Addition
-##### -, -=     Subtraction
-##### *, *=     Multiplication
-##### /, /=     Division
-##### //, //=   Integer division
-##### **, **=   Exponentiation
+x = x + y itu setara dengan x += y <br>
+## Macam-macam Operasi Aritmatika <br>
+________________________________ <br>
+* +, +=     Addition
+* -, -=     Subtraction
+* *, *=     Multiplication
+* /, /=     Division
+* //, //=   Integer division
+* **, **=   Exponentiation
