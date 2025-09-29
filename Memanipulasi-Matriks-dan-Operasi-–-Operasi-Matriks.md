@@ -11,7 +11,7 @@ print("Matriks A:\n", A)
 print("\nTranspose A:\n", A.T)
 ```
 ##### Output
-```txt
+```text
 Matriks A:
 [[1 2 3]
  [4 5 6]]
@@ -30,7 +30,7 @@ A = np.array([[1, 2, 3],
 print("Reshape A (3x2):\n", A.reshape(3, 2))
 ```
 ##### Output :
-```txt
+```text
 [[1 2]
  [3 4]
  [5 6]]
@@ -47,7 +47,7 @@ print("Elemen baris ke-2 kolom ke-3:", A[1, 2])
 print("Submatriks (baris 1-2, kolom 0-1):\n", A[0:2, 0:2])
 ```
 ##### Output
-```txt
+```text
 Baris ke-2: [4 5 6]
 Elemen baris ke-2 kolom ke-3: 6
 Submatriks:
@@ -65,7 +65,7 @@ print("Gabung Vertikal:\n", np.vstack((A, B)))
 print("Gabung Horizontal:\n", np.hstack((A, [[7], [8]])))
 ```
 ##### Output
-```txt
+```text
 Gabung Vertikal:
 [[1 2]
  [3 4]
@@ -82,7 +82,7 @@ A = np.array([[1, 2],
 print("Flatten A:", A.flatten())
 ```
 ##### Output
-```txt
+```text
 [1 2 3 4]
 ```
 ## Operasi Matriks artinya melakukan perhitungan matematika pada array 2D tersebut, sesuai aturan aljabar linear.
@@ -100,7 +100,7 @@ C = np.dot(A, B)
 print("np.dot(A,B) =\n", C)
 ```
 ##### Output
-``` txt
+``` text
 np.dot(A,B) =
  [[19 22]
  [43 50]]
@@ -115,7 +115,7 @@ result = np.inner(x, y)
 print("np.inner(x,y) =", result)
 ```
 ##### Output
-``` txt
+``` text
 np.inner(x,y) = 32
 ```
 #### h)	[np.cross()] = Perkalian silang (cross product) antara dua vektor 3 dimensi.
@@ -128,7 +128,7 @@ result = np.cross(u, v)
 print("np.cross(u,v) =", result)
 ```
 ##### Output
-```txt
+```text
 np.cross(u,v) = [-3  6 -3]
 ```
 #### i)	[np.tensordot()] = Dot product dengan kontrol sumbu yang ingin dijumlahkan.
@@ -143,7 +143,7 @@ result = np.tensordot(A, B, axes=1)
 print("np.tensordot(A,B,axes=1) =\n", result)
 ```
 ##### Output
-``` txt
+``` text
 np.tensordot(A,B,axes=1) =
  [[19 22]
  [43 50]]
@@ -158,7 +158,7 @@ result = np.outer(x, y)
 print("np.outer(x,y) =\n", result)
 ```
 ##### Output
-```txt
+```text
 np.outer(x,y) =
  [[ 4  5  6]
  [ 8 10 12]
@@ -176,7 +176,7 @@ result = np.kron(A, B)
 print("np.kron(A,B) =\n", result)
 ```
 ##### Output
-``` txt
+``` text
 np.kron(A,B) =
  [[ 0  5  0 10]
  [ 6  7 12 14]
@@ -202,7 +202,7 @@ result2 = np.einsum('i,i->', x, y)
 print("np.einsum('i,i->', x,y) =", result2)
 ```
 ##### Output
-``` txt
+``` text
 np.einsum('ij,jk->ik', A,B) =
  [[19 22]
  [43 50]]
