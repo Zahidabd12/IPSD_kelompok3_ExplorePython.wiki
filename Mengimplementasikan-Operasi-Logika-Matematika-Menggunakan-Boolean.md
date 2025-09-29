@@ -19,6 +19,7 @@ A > 0.5
 ``` txt
 array([False, False, False, False, False, False,  True,  True,  True,
         True,  True])
+```
 #### Tampilan Implementasi Operasi Aritmatikanya
 ``` txt
 array([0.6, 0.7, 0.8, 0.9, 1. ])
