@@ -18,7 +18,7 @@ print(arr1)
 print("Shape:", arr1.shape)
 ```
 ##### Output
-``` txt
+``` text
 Array 1 Dimensi:
 [10 20 30 40 50]
 Shape: (5,)
@@ -35,7 +35,7 @@ print(array_2d)
 print("\nBentuk array 2D:", array_2d.shape)
 ```
 ##### Output
-``` txt
+``` text
 Array 2 Dimensi:
 [[1 2 3]
  [4 5 6]
@@ -59,7 +59,7 @@ print(array_3d)
 print("Bentuk array 3D:", array_3d.shape)
 ```
 ##### Output
-``` txt
+``` text
 Array 3 Dimensi:
 [[[ 1  2  3]
   [ 4  5  6]
