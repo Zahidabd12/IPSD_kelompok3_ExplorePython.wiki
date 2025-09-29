@@ -1,13 +1,13 @@
 Agregasi adalah operasi yang menghitung statistik ringkasan dari nilai-nilai dalam array, seperti jumlah total, nilai rata-rata, nilai minimum, dan nilai maksimum. NumPy menyediakan fungsi-fungsi agregasi (atau aggregate functions) yang dapat bekerja di seluruh array atau sepanjang sumbu (axis) tertentu.
 Fungsi-fungsi utama yang relevan:
-* 'np.sum()'
-* 'np.mean()'
-* 'np.min()', 'np.max()'
-* 'np.std()' (standar deviasi), 'np.var()' (varians)
+* `np.sum()`
+* `np.mean()`
+* `np.min()`, `np.max()`
+* `np.std()` (standar deviasi), `np.var()` (varians)
 Dalam array multidimensi (misalnya matriks 2D):
-* 'axis=None' (default) akan menghitung agregasi di seluruh elemen array. 
-* 'axis=0' akan menghitung agregasi sepanjang kolom (merangkum baris). 
-* 'axis=1' akan menghitung agregasi sepanjang baris (merangkum kolom).
+* `axis=None` (default) akan menghitung agregasi di seluruh elemen array. 
+* `axis=0` akan menghitung agregasi sepanjang kolom (merangkum baris). 
+* `axis=1` akan menghitung agregasi sepanjang baris (merangkum kolom).
 
 Contoh Penggunaan Fungsi Agregasi
 | Fungsi          | Deskripsi                              |
