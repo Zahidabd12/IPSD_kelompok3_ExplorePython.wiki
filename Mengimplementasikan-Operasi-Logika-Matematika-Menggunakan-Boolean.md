@@ -24,3 +24,42 @@ array([False, False, False, False, False, False,  True,  True,  True,
 ``` txt
 array([0.6, 0.7, 0.8, 0.9, 1. ])
 ```
+#### Contoh Implementasi Boolean Mask
+* Kita bisa mengganti elemen tertentu berdasarkan kondisi atau indeks tertentu.
+* Misalnya: mengganti elemen pada indeks tertentu menjadi -1, atau mengganti semua elemen yang lebih besar dari 5 dengan -1.
+##### Input
+``` python
+A = np.arange(10)       #Buat array 0-9
+indices = [2, 4, 6]     #Buat indeks
+A[indices] = -1         #Ganti indeks 2,4,6 yg ada di A jadi -1
+A
+```
+##### Output
+``` txt
+array([ 0,  1, -1,  3, -1,  5, -1,  7,  8,  9])
+```
+##### Input
+``` python
+A = np.arange(10)   #Buat array 0-9
+A[A > 5] = -1       #Ganti indeks A yg lebih dari 5
+A
+```
+##### Output
+``` txt
+array([ 0,  1,  2,  3,  4,  5, -1, -1, -1, -1])
+```
+##### Input
+``` python
+a = np.array([10, 20, 30, 40, 50])
+
+# cari nilai yang >20 dan <50
+b = np.logical_and(a > 20, a < 50)
+print(b)         
+print(a[b])
+
+```
+##### Output
+``` txt
+[False False  True  True False]
+[30 40]
+```
