@@ -19,7 +19,7 @@ Dalam Python (dan juga NumPy), penomoran elemen selalu dimulai dari nol (0), buk
     Misalnya: `arr[0, 1, 2]` artinya elemen di lapisan pertama, baris kedua, kolom ketiga.  
 
 #### a)	Indexing pada Array 1 Dimensi
-##### Input :
+Input :
 ``` python
 import numpy as np
 arr1 = np.array([10, 20, 30, 40, 50])
@@ -30,7 +30,7 @@ print("Elemen pertama   :", arr1[0])   # 10
 print("Elemen kedua     :", arr1[1])   # 20
 print("Elemen terakhir  :", arr1[-1])  # 50
 ```
-#### Output
+Output
 ``` text
 Array 1D: [10 20 30 40 50]
 Elemen pertama   : 10
@@ -38,7 +38,7 @@ Elemen kedua     : 20
 Elemen terakhir  : 50
 ```
 #### b)	Indexing pada Array 2 Dimensi
-##### Input :
+Input :
 ``` python
 arr2 = np.array([[1, 2, 3],
                  [4, 5, 6],
@@ -51,7 +51,7 @@ print("Elemen baris 0 kolom 0:", arr2[0, 0])  # 1
 print("Elemen baris 1 kolom 2:", arr2[1, 2])  # 6
 print("Elemen baris terakhir kolom terakhir:", arr2[-1, -1])  # 9
 ```
-##### Output
+Output
 ``` text
 Array 2D:
  [[1 2 3]
@@ -62,7 +62,7 @@ Elemen baris 1 kolom 2: 6
 Elemen baris terakhir kolom terakhir: 9
 ```
 #### c)	Indexing pada Array 3 Dimensi
-##### Input :
+Input :
 ``` python
 arr3 = np.array([[[1, 2, 3],
                   [4, 5, 6]],
@@ -76,7 +76,7 @@ print("Elemen [0, 0, 0]:", arr3[0, 0, 0])  # 1
 print("Elemen [0, 1, 2]:", arr3[0, 1, 2])  # 6
 print("Elemen [1, 1, 1]:", arr3[1, 1, 1])  # 11
 ```
-##### Ouput
+Ouput
 ``` text
 Array 3D:
  [[[ 1  2  3]
