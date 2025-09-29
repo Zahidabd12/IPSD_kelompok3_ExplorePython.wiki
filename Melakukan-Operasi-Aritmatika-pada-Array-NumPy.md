@@ -1,79 +1,87 @@
 Operasi aritmatika di NumPy dilakukan secara element-wise, artinya setiap elemen di array pertama dipasangkan dengan elemen pada posisi yang sama di array kedua. Contoh operasi yang umum: - Penjumlahan + - Pengurangan - - Perkalian * - Pembagian /
-
-##### Input
+### Pertambahan
+Input
 ``` python
 x = np.array([[1, 2], [3, 4]])      #Pertambahan
 y = np.array([[5, 6], [7, 8]])
 x + y
 ```
-##### Output
+Output
 ``` text
 array([[ 6,  8],
        [10, 12]])
 ```
-##### Input
+### Pengurangan
+Input
 ``` python
 y - x   #pengurangan
 ```
-##### Output
+Output
 ``` text
 array([[4, 4],
        [4, 4]])
 ```
-##### Input
+### Perkalian
+Input
 ``` python
 x * y   #perkalian
 ```
-##### Output
+Output
 ``` text
 array([[ 5, 12],
        [21, 32]])
 ```
-##### Input
+### Pembagian
+Input
 ``` python
 y/x     #pembagian
 ```
-##### Output
+Output
 ``` text
 array([[5.        , 3.        ],
        [2.33333333, 2.        ]])
 ```
-##### Input
+###  Perkalian
+Input
 ``` python
 x*2     #perkalian
 ```
-##### Output
+Output
 ``` text
 array([[2, 4],
        [6, 8]])
 ```
-##### Input
+### Perpangkatan
+Input
 ``` python
 2**x        #perpangkatan
 ```
-##### Output
+Output
 ``` text
 array([[ 2,  4],
        [ 8, 16]])
 ```
-##### Input
+### Pembagian
+Input
 ``` python
 y/2     #pembagian
 ```
-##### Output
+Output
 ``` text
 array([[2.5, 3. ],
        [3.5, 4. ]])
 ```
-##### Input
+### Tipe Data
+Input
 ``` python
 (y/2).dtype     #tipe data
 ```
-##### Output
+Output
 ``` text
 dtype('float64')
 ```
-##### Input
+### Perkalian Array 2x2 dengan 4x4
+Input
 ``` python
 #Operasi Aritmatika tdk dapat dilakukan karena melakukan perkalian array 2x2 dgn 4x
 
@@ -81,7 +89,7 @@ x = np.array([1, 2, 3, 4]).reshape(2, 2)
 z = np.array([1, 2, 3, 4])
 x / z
 ```
-##### Output
+Output
 ``` text
 Error:
 [1;31m---------------------------------------------------------------------------[0m
@@ -93,7 +101,8 @@ Cell [1;32mIn[36], line 5[0m
 
 [1;31mValueError[0m: operands could not be broadcast together with shapes (2,2) (4,) 
 ```
-##### Input
+### Perkalian Array 2x2 dengan 2x2
+Input
 ``` python
 #Operasi Aritmatika dapat dilakukan karena melakukan perkalian array 2x2 dgn 2x2
 
@@ -102,64 +111,70 @@ z = np.array([1, 2, 3, 4]).reshape(2, 2)
 x / z
 
 ```
-##### Output
+Output
 ``` text
 array([[1., 1.],
        [1., 1.]])
 ```
-##### Input
+### Array z tipe 1x2
+Input
 ``` python
 #Memakai array Z tipe 1x2
 
 z = np.array([[2, 4]])
 z.shape
 ```
-##### Output
+Output
 ``` text
 (1, 2)
 ```
-##### Input
+### Perkalian array 1x2 dengan 2x2
+Input
 ``` python
 x/z
 ```
-##### Output
+Output
 ``` text
 array([[0.5, 0.5],
        [1.5, 1. ]])
 ```
-##### Input
+### Fungsi Concatenate
+Input
 ``` python
 #Sepertinya fungsi concatenate disini yakni utk meng-append array Z
 
 zz = np.concatenate([z, z], axis=0)
 zz
 ```
-##### Output
+Output
 ``` text
 array([[2, 4],
        [2, 4]])
 ```
-##### Input
+### Pembagian array 1x2 dengan 2x2
+Input
 ``` python
 x/zz
 ```
-##### Output
+Output
 ``` text
 array([[0.5, 0.5],
        [1.5, 1. ]])
 ```
-##### Input
+### Mengubah Array Z dengan tipe 2x1
+Input
 ``` python
 #Memakai array Z tipe 2x1
 
 z = np.array([[2],[4]])
 z.shape
 ```
-##### Output
+Output
 ``` text
 (2, 1)
 ```
-##### Input
+### Perkalian array 2x1 dengan 1x2
+Input
 ``` python
 x/z
 ```
@@ -168,12 +183,12 @@ x/z
 array([[0.5 , 1.  ],
        [0.75, 1.  ]])
 ```
-##### Input
+Input
 ``` python
 zz = np.concatenate([z, z], axis=1)
 zz
 ```
-##### Output
+Output
 ``` text
 array([[2, 2],
        [4, 4]])
