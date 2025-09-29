@@ -90,5 +90,59 @@ print(l)
 ``` text
 [0.   0.25 0.5  0.75 1.  ]
 ```
+4. Array yang diisi dengan urutan logaritma :
+`np.logspace` => membuat array dengan nilai yang tersebar secara logaritma antara n*start dan n*stop, berikut ini contohnya :
+**Input :**
+``` python
+log = np.logspace(0, 2, 5)
+print(log)
+```
+**Output:**
+``` text
+[  1.           3.16227766  10.          31.6227766  100.        ]
+```
+5. Array meshgrid :
+`np.meshgrid` => membuat grid koordinat dari dua vector yang biasa di gunakan untuk plotting dari fungsi 2 variable, berikut contohnya :
+**Input ;**
+``` python
+x = np.array([-1, 0, 1])
+y = np.array([-2, 0, 2])
+X, Y = np.meshgrid(x, y)
+print("X:\n", X)
+print("Y:\n", Y)
 
+Z = (X + Y)**2
+print("Z:\n", Z)
+```
+**Output :**
+``` text
+X:
+ [[-1  0  1]
+ [-1  0  1]
+ [-1  0  1]]
+Y:
+ [[-2 -2 -2]
+ [ 0  0  0]
+ [ 2  2  2]]
+Z:
+ [[9 4 1]
+ [1 0 1]
+ [1 4 9]]
+```
+6. Tipe array lainnya :
+* `np.fromfunction` => membuat array dengan mengisi nilai berdasarkan fungsi yang telah diberikan dengan fungsi yang memanggil indeks koordinat array, berikut contohnya :
+**Input :**
+``` python
+f = np.fromfunction(lambda i, j: i + j, (3, 3), dtype=int)
+print(f)
+```
+**Output :**
+``` text
+[[0 1 2]
+ [1 2 3]
+ [2 3 4]]
+```
+* `np.fromfile` => membuat array dengan data langsung dari file biner ataupun teks yang dapat menyediakan beberapa fungsi seperti menyimpan ke disk.
+* `np.genfromtxt`, `np.loadtxt` => membuat array dari data berkas teks juga mendukung dengan data yang memiliki nilai hilang.
+* `np.random.rand` => menghasilkan array dengan angka acak yang terdistribusi seragam antara 0 dan 1.
 
